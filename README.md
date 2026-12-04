@@ -26,7 +26,7 @@ Nous organisons, chaque premier jeudi du mois, des webinaires de présentation p
 
 ### Support de présentation :
 
-{% file src=".gitbook/assets/Webinaire Démarche Numérique Novembre 2026 (1).pdf" %}
+{% file src=".gitbook/assets/Webinaire Démarche Numérique Novembre 2026.pdf" %}
 
 ### Objectif
 

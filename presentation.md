@@ -1,20 +1,8 @@
----
-description: "Cette page présente les grands principes de «\_Démarche numérique\_». Une vidéo les résume."
----
-
 # Présentation
-
-_**Vidéo Vimeo (**&#x6C;es informations contenues dans cette vidéo sont explicitées dans le texte en dessous)_
-
-{% embed url="https://vimeo.com/333750506" %}
-5 minutes pour comprendre **demarche.numerique.gouv.fr**
-{% endembed %}
 
 **demarche.numerique.gouv.fr** est une application en ligne qui permet à tous les organismes exerçant des missions de service public de créer des démarches en ligne en quelques minutes et de gérer les demandes des usagers sur une plateforme dédiée.
 
 L'objectif est d'assurer la dématérialisation dans les meilleures conditions en simplifiant la vie des usagers, l'instruction des demandes et en faisant économiser de l’argent à l’État et au contribuable.
-
-<figure><img src=".gitbook/assets/2022_10_25_Flyers_DS.jpg" alt=""><figcaption></figcaption></figure>
 
 ## Un outil visant à accélérer la dématérialisation
 
@@ -51,4 +39,4 @@ L'ensemble des Startups d’État sont présentées sur [**beta.gouv.fr**](https
 
 ### **Vous trouverez ci-dessous notre support de présentation :**
 
-{% file src=".gitbook/assets/Webinaire Démarche Numérique Novembre 2026.pdf" %}
+{% file src=".gitbook/assets/Webinaire Démarche numérique Décembre.pptx" %}
