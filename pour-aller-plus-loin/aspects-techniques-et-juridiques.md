@@ -4,7 +4,7 @@
 
 **demarche.numerique.gouv.fr** est développée en interne au sein de la Direction interministérielle du numérique (DINUM).
 
-L’hébergement est assuré au travers d'un environnement SEC NUM CLOUD chez l'hébergeur OVH, leader européen de l'hébergement, compatible RGS (toutes les données sont hébergées en France), qui garantit une disponibilité du service de 99,99 % du temps. En plus d'un environnement privé SECNUM, 1 serveur sert au backup, ces serveurs communiquent à travers des lignes dédiées (offre OVH vRack, qui ne passe pas par internet). La communication sur **demarche.numerique.gouv.fr** se fait en HTTPS (sécurisé). La disponibilité de l’application est monitorée en continu avec des sondes évaluant les serveurs, le stockage, les logiciels, les droits utilisateurs, la connexion internet et les connexions serveurs. La disponibilité constatée est affichée à l’url suivante : [https://status.demarche.numerique.gouv.fr/](https://status.demarche.numerique.gouv.fr/).
+L’hébergement est assuré au travers d'un environnement SEC NUM CLOUD chez l'hébergeur OVH, leader européen de l'hébergement, compatible RGS (toutes les données sont hébergées en France), qui garantit une disponibilité du service de 99,99 % du temps. La communication sur **demarche.numerique.gouv.fr** se fait en HTTPS (sécurisé). La disponibilité de l’application est monitorée en continu avec des sondes évaluant les serveurs, le stockage, les logiciels, les droits utilisateurs, la connexion internet et les connexions serveurs. La disponibilité constatée est affichée à l’url suivante : [https://status.demarche.numerique.gouv.fr/](https://status.demarche.numerique.gouv.fr/).
 
 Le support client est assuré directement par l’équipe, joignable par email à l’adresse [contact@demarche.numerique.gouv.fr](mailto:contact@demarche.numerique.gouv.fr) et par téléphone.
 
@@ -24,7 +24,7 @@ Cela signifie par exemple qu’il est possible, sauf disposition contraire expre
 
 Il conviendra dans ce cas de s’assurer que les prénom, nom et qualité de l’auteur de la décision sont bien mentionnés. Une signature numérisée peut être ajoutée à l’attestation via l’éditeur mais elle n’est pas nécessaire pour que l’attestation ait des effets juridiques.
 
-## **demarche.numerique.gouv.fr** permet-elle de disposer de preuves juridiques ?
+## **demarche.numerique.gouv.fr** permet de disposer de preuves juridiques ?
 
 Oui.
 
