@@ -104,9 +104,23 @@ Le dépôt du dossier peut nécessiter de remplir un document vierge annexe au f
 
 La capacité maximale d’ajout de pièce jointe est **de 200 Mo au total par champ.** Si l'ensemble des pièces jointes dépasse 200 Mo, vous devrez revoir le format de votre pièce jointe.
 
-Formats de pièces jointes acceptés (selon le paramétrage de l'administrateur) : .pdf, .doc, .docx, .xls, .xlsx, .csv, .ppt, .pptx, .odt, .ods, .odp, .jpg, .jpeg, .png\
+**Formats de pièces jointes acceptés (selon le paramétrage de l'administrateur) :**&#x20;
+
+Document texte : .pdf, .doc, .docx,.odt, .txt,.md, .markdown, .rtf&#x20;.pages
+
+Tableur : .xls,.klsx, .ods, .csv...
+
+Présentation : .ppt, .pptx, .odp...
+
+Données : .xml, .json, .csv, .kml, .gmx, .tsv, .dbf...
+
+Audio : .m4a, .mp3, .wav, .aac...
+
+Vidéo : .mp4, .mov, .wmv, .3gp...
+
+Archive compressée : .zip, 7z, .rar, .gz...\
 \
-En ce qui concerne le champ de pièce à joindre "titre d'identité", l’usager pourra joindre une carte d’identité (uniquement le recto), passeport, titre de séjour ou autre justificatif d’identité. Les formats acceptés pour cette pièce seront uniquement : **image / scan** (**.jpg, .jpeg, .png**) **uniquement de 20 Mo max.** Dans le cadre du RGPD, le titre d’identité sera **filigrané** et **automatiquement supprimé une fois le dossier traité** (accepté, refusé ou classé sans suite).
+En ce qui concerne le champ de pièce à joindre " **Titre d'identité**", l’usager pourra joindre une carte d’identité (uniquement le recto), passeport, titre de séjour ou autre justificatif d’identité. Les formats acceptés pour cette pièce seront uniquement : **.jpg, .jpeg, .png** **avec une taille maximale 20 Mo.** Dans le cadre du RGPD, le titre d’identité sera **filigrané** et **automatiquement supprimé une fois le dossier traité** (accepté, refusé ou classé sans suite).
 
 #### Co-construction du dossier : inviter une personne à modifier le dossier
 
@@ -208,7 +222,7 @@ Vous avez la possibilité de rechercher un dossier en saisissant le numéro de d
 
 <figure><img src="../.gitbook/assets/image (393).png" alt=""><figcaption></figcaption></figure>
 
-**Personnaliser la liste des dossiers**&#x20;
+**Personnaliser la liste des dossiers**
 
 Pour chaque dossier, les informations suivantes sont systématiquement affichées :
 
@@ -226,30 +240,28 @@ Les informations sélectionnées seront affichées sous l'intitulé de la démar
 
 <figure><img src="../.gitbook/assets/image (395).png" alt=""><figcaption></figcaption></figure>
 
-**Filtrer l'affichage des dossiers**&#x20;
+**Filtrer l'affichage des dossiers**
 
 Par ailleurs, pour personnaliser votre tableau de bord et faciliter la recherche, vous pouvez **filtrer l’affichage** de vos dossiers selon plusieurs critères :
 
 * Par démarche
-* Par dossier partagé&#x20;
+* Par dossier partagé
 * L'état de traitement ( brouillon, déposé, en instruction, accepté, refusé, classé sans suite )
 * Les alertes sur le dossier ( nouveau message, message avec attente de réponse, à corriger,expire bientot )
-* La date de création du dossier&#x20;
+* La date de création du dossier
 * La date de dépôt du dossier
 
 <figure><img src="../.gitbook/assets/image (396).png" alt=""><figcaption></figcaption></figure>
 
-Vous pouvez sélectionner plus filtres puis cliquer sur le bouton " afficher les dossiers".&#x20;
+Vous pouvez sélectionner plus filtres puis cliquer sur le bouton " afficher les dossiers".
 
 {% hint style="info" %}
 Les dossiers comportant une alerte, par exemple un nouveau message de l’instructeur ou une demande de correction, remontent automatiquement en haut de la liste des dossiers.
 {% endhint %}
 
-Exemple d’affichage pour filtrer les dossiers accepté et comportant un nouveau message :&#x20;
+Exemple d’affichage pour filtrer les dossiers accepté et comportant un nouveau message :
 
 <figure><img src="../.gitbook/assets/image (398).png" alt=""><figcaption></figcaption></figure>
-
-
 
 **Décision du dossier avec accusé de lecture**
 
@@ -263,15 +275,15 @@ L’usager est prévenu par e-mail qu’une décision a été rendue sur son dos
 
 <figure><img src="../.gitbook/assets/Capture d’écran 2024-07-17 à 16.14.40.png" alt=""><figcaption><p>Affichage de la décision</p></figcaption></figure>
 
-**Dossiers partagés**&#x20;
+**Dossiers partagés**
 
 Vous pouvez filtrer les dossiers partagés avec vous , c'est-à-dire les dossiers sur lesquels l'usager a été invité afin d'apporter des modifications ou de participer à la complétude du dossier. **L'invité peut modifier le dossier mais ne peut le déposer à la place de l'usager qui a initié le dossier:**
 
 <figure><img src="../.gitbook/assets/image (399).png" alt=""><figcaption></figcaption></figure>
 
-**Expiration des dossiers**&#x20;
+**Expiration des dossiers**
 
-Vous pouvez filtrer les dossiers expirant grâce au filtre « Expire bientôt ». Il s’agit de dossiers qui n’ont pas encore été supprimés.  \
+Vous pouvez filtrer les dossiers expirant grâce au filtre « Expire bientôt ». Il s’agit de dossiers qui n’ont pas encore été supprimés.\
 En effet, afin d’être conforme au **RGPD** et à nos **Conditions Générales d’Utilisation**, les dossiers n’ont pas vocation à être conservés indéfiniment sur la plateforme. Vous recevrez un e-mail de notification 14 jours avant la suppression de votre dossier, comme illustré ci-dessous :
 
 <figure><img src="../.gitbook/assets/image (315).png" alt=""><figcaption></figcaption></figure>
@@ -286,11 +298,11 @@ En effet, afin d’être conforme au **RGPD** et à nos **Conditions Générales
 
 ### Corbeille
 
-Pour accéder à la corbeille, vous pouvez cliquer sur le bouton dédié situé en haut à droite de l'écran :&#x20;
+Pour accéder à la corbeille, vous pouvez cliquer sur le bouton dédié situé en haut à droite de l'écran :
 
 <figure><img src="../.gitbook/assets/image (401).png" alt=""><figcaption></figcaption></figure>
 
-Vous retrouverez les dossiers qui n'ont pas été supprimés définitivement et que vous pouvez encore restaurer ou télécharger.&#x20;
+Vous retrouverez les dossiers qui n'ont pas été supprimés définitivement et que vous pouvez encore restaurer ou télécharger.
 
 <figure><img src="../.gitbook/assets/image (400).png" alt=""><figcaption></figcaption></figure>
 
@@ -300,8 +312,6 @@ Vous retrouverez dans cet onglet la liste des dossiers supprimés définitivemen
 
 \
 En effet, afin de respecter les principes du RGPD et nos conditions générales d’utilisation, nous ne pouvons conserver les données personnelles des usagers au-delà de la durée de conservation définie par le service en charge de la démarche. Vous êtes toutefois averti 14 jours avant la suppression définitive des dossiers.
-
-
 
 <figure><img src="../.gitbook/assets/image (402).png" alt=""><figcaption></figcaption></figure>
 
