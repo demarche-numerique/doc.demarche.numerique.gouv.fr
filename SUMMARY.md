@@ -59,6 +59,7 @@
   * [Webhooks](api-graphql/webhooks/README.md)
     * [Recevoir les notifications](api-graphql/webhooks/recevoir-les-notifications.md)
     * [Gérer ses webhooks](api-graphql/webhooks/gerer-ses-webhooks.md)
+  * [Les colonnes des champs](api-graphql/les-colonnes-des-champs.md)
   * [Pagination](api-graphql/pagination.md)
   * [Gestion des Erreurs](api-graphql/gestion-des-erreurs.md)
   * [Cas d'usages / exemple d'implémentation](api-graphql/cas-dusages-exemple-dimplementation/README.md)
